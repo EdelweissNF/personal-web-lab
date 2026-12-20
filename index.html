@@ -1,1 +1,83 @@
-
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Edelweiss — Building quietly. Learning continuously.</title>
+<meta name="description" content="Personal developer portfolio of Edelweiss (EdelweissNF): a self-directed learner exploring programming, AI, web development, mathematics, and economics.">
+<meta name="theme-color" content="#0a0e1a">
+<meta property="og:title" content="Edelweiss — Building quietly. Learning continuously.">
+<meta property="og:description" content="Projects, skills, and learning journey of a self-directed developer.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Ccircle cx='16' cy='16' r='5' fill='%236aa4ff'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="nav">
+  <a class="brand" href="#hero" aria-label="Edelweiss, home">Edelweiss</a>
+  <button class="nav-toggle" aria-expanded="false" aria-controls="menu">Menu</button>
+  <nav id="menu" aria-label="Main">
+    <a href="#about">About</a><a href="#projects">Projects</a><a href="#skills">Skills</a>
+    <a href="#journey">Journey</a><a href="#terminal">Terminal</a><a href="#contact">Contact</a>
+  </nav>
+</header>
+<main id="main">
+  <section id="hero" class="hero">
+    <div class="wrap hero-grid">
+      <div>
+        <p class="kicker">EdelweissNF</p>
+        <h1>Building quietly.<br>Learning continuously.</h1>
+        <p class="lead">I'm Edelweiss, a self-directed learner exploring programming, AI, web development, mathematics, and economics. I learn by building things that actually run.</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">Explore projects</a>
+          <a class="btn" href="#about">About me</a>
+        </div>
+      </div>
+      <svg class="bloom" viewBox="-100 -100 200 200" role="img" aria-label="Abstract six-petal bloom, slowly rotating">
+        <g class="spin" fill="none" stroke="#6aa4ff" stroke-width=".6">
+          <g id="petals"></g>
+          <circle r="5" fill="#6aa4ff" stroke="none"/>
+          <circle r="92" stroke-opacity=".18"/><circle r="60" stroke-opacity=".18"/>
+        </g>
+      </svg>
+    </div>
+  </section>
+  <section id="about" class="wrap sec">
+    <h2>About</h2>
+    <div class="cols">
+      <p>I'm learning in the open and on my own terms. Programming, AI, web development, math, and economics are the things I keep coming back to, and the way I make them stick is by turning them into projects.</p>
+      <ul class="plain">
+        <li><strong>Consistency over perfection.</strong> Small steps, shipped regularly.</li>
+        <li><strong>Execution over consumption.</strong> A working prototype teaches more than ten tutorials.</li>
+        <li><strong>Honest thinking.</strong> I'd rather know where I'm wrong than feel right.</li>
+        <li><strong>Independence.</strong> AI is a tool I use, not a crutch I lean on.</li>
+      </ul>
+    </div>
+    <p class="muted">Currently exploring: Python, vanilla web development, AI-assisted workflows, math for programming.</p>
+  </section>
+  <section id="projects" class="wrap sec"><h2>Projects</h2><div id="project-list" class="cards"></div></section>
+  <section id="skills" class="wrap sec">
+    <h2>Skills</h2><p class="muted">Labels describe where I am with each skill, not a score.</p>
+    <ul id="skill-list" class="skills"></ul>
+  </section>
+  <section id="journey" class="wrap sec">
+    <h2>Learning journey</h2><p class="muted">Select an entry to expand it.</p>
+    <ol id="timeline" class="timeline"></ol>
+  </section>
+  <section id="terminal" class="wrap sec">
+    <h2>Terminal</h2>
+    <div class="term" id="term">
+      <div id="term-out" class="term-out" role="log" aria-live="polite"></div>
+      <form id="term-form" class="term-form" autocomplete="off">
+        <label for="term-in">$</label><input id="term-in" type="text" spellcheck="false" autocapitalize="off" aria-label="Terminal command">
+      </form>
+    </div>
+    <p class="muted">Try: help, about, projects, skills, contact. Arrow up repeats the last command.</p>
+  </section>
+  <section id="contact" class="wrap sec"><h2>Contact</h2><ul id="contact-list" class="plain contact"></ul></section>
+</main>
+<footer class="wrap foot"><span>Edelweiss &copy; <span id="year"></span></span><span>Built with plain HTML, CSS, and JavaScript.</span></footer>
+<script src="js/data.js"></script><script src="js/render.js"></script><script src="js/terminal.js"></script><script src="js/main.js"></script>
+</body>
+</html>
